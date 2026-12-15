@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Análise SWOT (FOFA) do Bunker AppSec (BNK): forças, fraquezas, oportunidades, ameaças e estratégias da startup acadêmica do IFSP Campus Guarulhos.">
+    <meta name="theme-color" content="#050505">
+    <meta name="author" content="Bunker AppSec">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Análise SWOT | Bunker AppSec">
+    <meta property="og:description" content="Diagnóstico estratégico de ambiente interno e externo do Bunker AppSec.">
+    <meta property="og:url" content="https://bunker.simplifica.gru.br/swot.html">
+    <meta name="twitter:card" content="summary">
+
+    <title>Análise SWOT | Bunker AppSec</title>
+
+    <link rel="canonical" href="https://bunker.simplifica.gru.br/swot.html">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body data-bs-theme="dark">
+    <div class="site-cursor-glow" aria-hidden="true"></div>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo" aria-label="Bunker AppSec — página inicial">
+                <img src="assets/img/logo.svg" alt="Bunker AppSec" height="34">
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav aria-label="Navegação principal">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html#missao">Missão</a></li>
+                    <li><a href="index.html#acoes">Ações</a></li>
+                    <li><a href="index.html#equipe">Equipe</a></li>
+                    <li><a href="index.html#localizacao">Localização</a></li>
+                    <li><a href="quem-somos.html">Quem somos</a></li>
+                    <li><a href="personas.html">Personas</a></li>
+                    <li><a href="swot.html" class="is-active" aria-current="page">Análise SWOT</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li>
+                        <a class="btn-outline" href="https://github.com/dahlinpereira/bnk-appsec"
+                           target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- Cabeçalho da página -->
+        <section class="page-hero">
+            <div class="orb orb-1" aria-hidden="true"></div>
+            <div class="container">
+                <a class="back-link fade-in" href="index.html"><span aria-hidden="true">←</span> Voltar para a página inicial</a>
+                <span class="eyebrow fade-in delay-1">Análise SWOT · FOFA</span>
+                <h1 class="fade-in delay-1">Diagnóstico estratégico<br>da <span class="highlight">Bunker AppSec.</span></h1>
+                <p class="lead fade-in delay-2">
+                    Mapeamento dos fatores internos (Pontos Fortes e Fraquezas) e externos (Oportunidades e Ameaças)
+                    que orientam as decisões da nossa startup acadêmica de desenvolvimento seguro no IFSP Campus Guarulhos.
+                </p>
+            </div>
+        </section>
+
+        <!-- Matriz SWOT 2x2 -->
+        <section class="section section-alt" id="matriz-swot">
+            <div class="container">
+                <div class="section-header slide-up">
+                    <span class="eyebrow">Diagnóstico Organizacional</span>
+                    <h2>Ambiente Interno e Externo.</h2>
+                    <p class="lead">
+                        Avaliação construída em equipe a partir da estrutura real do projeto: papéis Scrum,
+                        stack tecnológica, ações de extensão e cenário do mercado de tecnologia e segurança.
+                    </p>
+                </div>
+
+                <div class="swot-grid">
+                    <!-- Pontos Fortes -->
+                    <article class="swot-card slide-up delay-1">
+                        <div class="swot-card-header">
+                            <div class="swot-badge-group">
+                                <div class="icon" aria-hidden="true"><i class="bi bi-shield-check"></i></div>
+                                <div>
+                                    <span class="swot-env-tag">Ambiente Interno · Fator Positivo</span>
+                                    <h3>Pontos Fortes</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="swot-desc">
+                            Atributos internos positivos, tangíveis e intangíveis, que estão sob controle da equipe e diferenciam o Bunker AppSec.
+                        </p>
+                        <ul class="swot-list">
+                            <li>
+                                <strong>Security by Design no DNA:</strong> segurança tratada como requisito desde o primeiro commit, e não como remendo final.
+                            </li>
+                            <li>
+                                <strong>Papéis definidos com metodologia ágil:</strong> estrutura Scrum clara (Scrum Master, vice-líder, Front-end/Acessibilidade e Segurança/Backend) com registro contínuo de decisões.
+                            </li>
+                            <li>
+                                <strong>Fluxo profissional no GitHub:</strong> código aberto, versionamento com branches, commits, Pull Requests, revisão por pares e disciplina de zero segredos no repositório.
+                            </li>
+                            <li>
+                                <strong>Acessibilidade e usabilidade:</strong> desenvolvimento com HTML5 semântico, CSS3 responsivo, Bootstrap 5 e atenção às diretrizes WCAG.
+                            </li>
+                            <li>
+                                <strong>Vínculo institucional e quatro frentes de atuação:</strong> respaldo do IFSP Campus Guarulhos atuando em Consultoria, Capacitação, Prestação de Serviço e Projetos de Engenharia.
+                            </li>
+                            <li>
+                                <strong>Baixo custo operacional:</strong> uso de ferramentas gratuitas e abertas (GitHub, Trello, Figma, XAMPP e VS Code), permitindo atender pequenos negócios de forma acessível.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Fraquezas -->
+                    <article class="swot-card slide-up delay-2">
+                        <div class="swot-card-header">
+                            <div class="swot-badge-group">
+                                <div class="icon" aria-hidden="true"><i class="bi bi-exclamation-triangle"></i></div>
+                                <div>
+                                    <span class="swot-env-tag">Ambiente Interno · Ponto de Melhoria</span>
+                                    <h3>Fraquezas</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="swot-desc">
+                            Limitações internas sob controle da organização que podem dificultar o alcance das metas e indicam áreas prioritárias de evolução.
+                        </p>
+                        <ul class="swot-list">
+                            <li>
+                                <strong>Equipe enxuta e carga acadêmica:</strong> apenas 4 integrantes dividindo o tempo entre disciplinas da graduação (ADS) e entregas da startup.
+                            </li>
+                            <li>
+                                <strong>Marca ainda em consolidação:</strong> por ser uma startup acadêmica recente, possui pouco histórico de portfólio comercial e menor reconhecimento fora do campus.
+                            </li>
+                            <li>
+                                <strong>Infraestrutura e stack limitadas:</strong> dependência de hospedagem compartilhada (cPanel) e stack básica (HTML, CSS, JS, PHP/MySQL), sem esteira automatizada de CI/CD ou testes de penetração avançados.
+                            </li>
+                            <li>
+                                <strong>Ausência de atendimento dedicado contínuo:</strong> dificuldade de atendimento 24h para suporte em sistemas críticos de grande porte.
+                            </li>
+                            <li>
+                                <strong>Comunicação externa inicial:</strong> dependência orgânica do portal e do GitHub, com pouca presença em canais de divulgação para atrair demandantes da região.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Oportunidades -->
+                    <article class="swot-card slide-up delay-1">
+                        <div class="swot-card-header">
+                            <div class="swot-badge-group">
+                                <div class="icon" aria-hidden="true"><i class="bi bi-rocket-takeoff"></i></div>
+                                <div>
+                                    <span class="swot-env-tag">Ambiente Externo · Fator Atrativo</span>
+                                    <h3>Oportunidades</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="swot-desc">
+                            Fatores externos atrativos no ecossistema de Guarulhos e no mercado digital que impulsionam o propósito e o crescimento do projeto.
+                        </p>
+                        <ul class="swot-list">
+                            <li>
+                                <strong>Demanda reprimida em PMEs e organizações sociais:</strong> pequenas empresas, profissionais liberais e associações locais precisam de presença web segura, mas não têm orçamento para grandes consultorias.
+                            </li>
+                            <li>
+                                <strong>Exigências da LGPD e conscientização digital:</strong> aumento da preocupação com proteção de dados, golpes digitais e conformidade legal mesmo em pequenos negócios.
+                            </li>
+                            <li>
+                                <strong>Curricularização da extensão no IFSP:</strong> incentivo institucional para conectar estudantes a demandas reais da comunidade de Guarulhos e região.
+                            </li>
+                            <li>
+                                <strong>Capacitação como porta de entrada:</strong> procura crescente por oficinas e conteúdos práticos sobre segurança web, senhas e boas práticas de desenvolvimento.
+                            </li>
+                            <li>
+                                <strong>Visibilidade da comunidade open source:</strong> uso do GitHub público como vitrine técnica para atrair colaboradores, parceiros acadêmicos e futuros projetos.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Ameaças -->
+                    <article class="swot-card slide-up delay-2">
+                        <div class="swot-card-header">
+                            <div class="swot-badge-group">
+                                <div class="icon" aria-hidden="true"><i class="bi bi-lightning-charge"></i></div>
+                                <div>
+                                    <span class="swot-env-tag">Ambiente Externo · Fator de Risco</span>
+                                    <h3>Ameaças</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="swot-desc">
+                            Fatores externos fora do controle direto da startup que podem colocar em risco a operação, a reputação ou a continuidade das entregas.
+                        </p>
+                        <ul class="swot-list">
+                            <li>
+                                <strong>Evolução acelerada de ataques cibernéticos:</strong> novas vulnerabilidades, automação de varreduras e ataques de phishing ou injeção exigem atualização constante.
+                            </li>
+                            <li>
+                                <strong>Concorrência informal e soluções genéricas:</strong> oferta de sites muito baratos ou feitos sem critérios de segurança/acessibilidade que disputam o mesmo público local.
+                            </li>
+                            <li>
+                                <strong>Baixa cultura preventiva dos demandantes:</strong> muitos pequenos negócios só buscam segurança após sofrerem um incidente, resistindo a investir antes do problema.
+                            </li>
+                            <li>
+                                <strong>Mudanças de calendário e rotatividade acadêmica:</strong> recessos letivos, formaturas ou troca de turmas podem afetar a continuidade de projetos de longo prazo.
+                            </li>
+                            <li>
+                                <strong>Riscos regulatórios e de responsabilidade:</strong> falhas em aplicações de terceiros ou tratamento inadequado de dados sob a LGPD podem gerar desgaste de confiança.
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cruzamento Estratégico (Hofrichter, 2017) -->
+        <section class="section" id="cruzamento">
+            <div class="container">
+                <div class="section-header slide-up">
+                    <span class="eyebrow">Como agir a partir do diagnóstico</span>
+                    <h2>Matriz de Cruzamento Estratégico.</h2>
+                    <p class="lead">
+                        Cruzar os quadrantes internos e externos transforma a análise SWOT em decisões práticas:
+                        quando atacar, como defender, o que ajustar e onde proteger a operação.
+                    </p>
+                </div>
+
+                <div class="strategy-grid">
+                    <article class="strategy-card slide-up delay-1">
+                        <div class="strategy-head">
+                            <span class="strategy-tag">Pontos Fortes × Oportunidades</span>
+                            <span class="strategy-posture">Estratégia Ofensiva</span>
+                        </div>
+                        <h3>Fazer o melhor uso</h3>
+                        <p>
+                            Usar a cultura de <strong>Security by Design</strong>, a acessibilidade e o respaldo do IFSP Guarulhos
+                            para atender PMEs e ONGs locais com consultorias, oficinas de capacitação e sites seguros a custo acessível.
+                        </p>
+                    </article>
+
+                    <article class="strategy-card slide-up delay-2">
+                        <div class="strategy-head">
+                            <span class="strategy-tag">Fraquezas × Oportunidades</span>
+                            <span class="strategy-posture">Estratégia Defensiva</span>
+                        </div>
+                        <h3>Examinar concorrentes e evoluir</h3>
+                        <p>
+                            Superar o baixo reconhecimento inicial transformando cada entrega de extensão em estudo de caso no GitHub,
+                            além de automatizar verificações básicas de segurança (linters e checklists) para ganhar escala com equipe reduzida.
+                        </p>
+                    </article>
+
+                    <article class="strategy-card slide-up delay-3">
+                        <div class="strategy-head">
+                            <span class="strategy-tag">Pontos Fortes × Ameaças</span>
+                            <span class="strategy-posture">Estratégia de Ajuste</span>
+                        </div>
+                        <h3>Restaurar e proteger pontos fortes</h3>
+                        <p>
+                            Usar o rigor de revisão por pares (Pull Requests) e as ações de capacitação para educar clientes sobre LGPD
+                            e riscos reais, diferenciando o trabalho técnico da Bunker frente à concorrência informal sem segurança.
+                        </p>
+                    </article>
+
+                    <article class="strategy-card slide-up delay-4">
+                        <div class="strategy-head">
+                            <span class="strategy-tag">Fraquezas × Ameaças</span>
+                            <span class="strategy-posture">Estratégia de Sobrevivência</span>
+                        </div>
+                        <h3>Dar a volta e mitigar riscos</h3>
+                        <p>
+                            Definir escopos claros e realistas para o calendário acadêmico, documentar arquitetura e decisões no repositório
+                            para evitar perda de conhecimento entre semestres e priorizar projetos compatíveis com a capacidade da equipe.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chamada final -->
+        <section class="section cta-section">
+            <div class="container">
+                <div class="cta-card slide-up">
+                    <span class="eyebrow">Próximo passo</span>
+                    <h2>Quer conhecer mais sobre<br>nossa equipe e serviços?</h2>
+                    <p>
+                        Explore as personas dos integrantes ou envie sua demanda para analisarmos juntos.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="contato.html" class="btn-primary">Fale conosco</a>
+                        <a href="quem-somos.html" class="btn-secondary">Quem somos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="assets/img/logo.svg" alt="Bunker AppSec" height="28">
+                <p>Segurança em cada linha.</p>
+            </div>
+
+            <nav class="footer-links" aria-label="Links do rodapé">
+                <a href="index.html">Início</a>
+                <a href="quem-somos.html">Quem somos</a>
+                <a href="personas.html">Personas</a>
+                <a href="swot.html">Análise SWOT</a>
+                <a href="contato.html">Contato</a>
+                <a href="https://github.com/dahlinpereira/bnk-appsec"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="#conteudo">Voltar ao topo ↑</a>
+            </nav>
+
+            <p class="footer-copy">© <span id="year">2026</span> Bunker AppSec (BNK) · IFSP Guarulhos</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js?v=4"></script>
+</body>
+</html>
