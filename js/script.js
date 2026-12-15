@@ -36,7 +36,9 @@ document.addEventListener("DOMContentLoaded", () => {
         ".service-item",
         ".location-info",
         ".step",
-        ".principle"
+        ".principle",
+        ".swot-card",
+        ".strategy-card"
     ].join(", ");
 
     document.querySelectorAll(glowCardSelectors).forEach((card) => {
