@@ -14,11 +14,12 @@ O BNK AppSec é um projeto acadêmico desenvolvido em equipe, com foco na constr
 
 ## Páginas do portal
 
-O portal do Bunker AppSec é formado por quatro páginas:
+O portal do Bunker AppSec é formado por cinco páginas:
 
 - `index.html` — página principal: equipe, missão/visão/valores, ações de extensão e localização;
 - `quem-somos.html` — história da startup e detalhes de cada ação de extensão;
 - `personas.html` — perfil profissional de cada integrante da equipe;
+- `swot.html` — análise SWOT (Pontos Fortes, Fraquezas, Oportunidades e Ameaças) e cruzamento estratégico;
 - `contato.html` — formulário com Nome, E-mail, Assunto e Conteúdo, enviado por `enviar.php` para o Scrum Master.
 
 ## Tecnologias
@@ -26,6 +27,8 @@ O portal do Bunker AppSec é formado por quatro páginas:
 - HTML5
 - CSS3
 - JavaScript
+- Bootstrap 5 e Bootstrap Icons
+- PHP (formulário de contato)
 
 Novas tecnologias serão documentadas conforme a evolução do projeto.
 
